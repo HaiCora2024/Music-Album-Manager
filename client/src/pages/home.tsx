@@ -1,6 +1,24 @@
 import React, { useState } from 'react';
 import { Link } from 'wouter';
 
+const pastShows = [
+  { date: '10 Sep', venue: 'Platform Tavern', city: 'Southampton, UK' },
+  { date: '12 Sep', venue: 'Medina Bookshop', city: 'Cowes, UK' },
+  { date: '17 Sep', venue: 'Biddle Bros', city: 'London, UK' },
+  { date: '18 Sep', venue: 'The Jenny Lind', city: 'Hastings, UK' },
+  { date: '19 Sep', venue: 'Hanushka Coffee House', city: 'Hastings, UK' },
+  { date: '15—28 Oct', venue: 'Italian Tour', city: 'For booking contact Cattivi Guagliuni Booking' },
+  { date: '30 Oct', venue: 'NIU', city: 'Barcelona, Spain' },
+  { date: '03 Nov', venue: 'Plumas & Flores', city: 'Porto, Portugal' },
+  { date: '05 Nov', venue: 'Passevite Art Gallery', city: 'Lisbon, Portugal' },
+  { date: '07 Nov', venue: 'Experimentáculo', city: 'Setúbal, Portugal' },
+  { date: '12 Nov', venue: 'Grémio Operário', city: 'Coimbra, Portugal' },
+  { date: '20 Nov', venue: 'Allan Vers', city: 'Cox, France' },
+  { date: '23 Nov', venue: 'Le Quartier Général Oberkampf', city: 'Paris, France' },
+  { date: '26 Nov', venue: 'Ô Petit Voyageur', city: 'Douai, France (Acoustic Show)' },
+  { date: '27 Nov', venue: 'Ô Petit Voyageur', city: 'Douai, France' },
+];
+
 export default function Home() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [showPastShows, setShowPastShows] = useState(false);
@@ -307,19 +325,19 @@ export default function Home() {
           <h3 className="text-3xl md:text-4xl font-light mb-4 text-center uppercase tracking-wider relative z-10">
             Upcoming Shows
           </h3>
-          <p className="text-center text-gray-400 text-sm uppercase tracking-widest mb-16">2026</p>
+          <p className="text-center text-gray-400 text-sm uppercase tracking-widest mb-16">2027</p>
 
           <div className="max-w-4xl mx-auto space-y-6">
-            {/* 30 OCT - NIU Barcelona */}
+            {/* 09 MAR - Galeriehaus */}
             <div className="group border-b border-white/10 hover:border-white/50 hover:bg-white/5 transition-all duration-300 p-8 flex flex-col md:flex-row justify-between items-center gap-6">
               <div className="flex gap-12 items-center w-full md:w-auto">
                 <div className="text-center min-w-[80px]">
-                  <div className="text-4xl font-light group-hover:scale-110 transition-transform">30</div>
-                  <div className="text-xs text-gray-400 uppercase tracking-widest mt-1">Oct</div>
+                  <div className="text-4xl font-light group-hover:scale-110 transition-transform">09</div>
+                  <div className="text-xs text-gray-400 uppercase tracking-widest mt-1">Mar</div>
                 </div>
                 <div className="flex flex-col">
-                  <span className="text-2xl font-light tracking-wide">NIU</span>
-                  <span className="text-gray-500 uppercase text-xs tracking-widest mt-1">Barcelona, Spain</span>
+                  <span className="text-2xl font-light tracking-wide">Galeriehaus</span>
+                  <span className="text-gray-500 uppercase text-xs tracking-widest mt-1">Hof, Germany</span>
                 </div>
               </div>
               <a
@@ -330,16 +348,16 @@ export default function Home() {
               </a>
             </div>
 
-            {/* 03 NOV - PLUMAS & FLORES Porto */}
+            {/* 15 MAY - Retronom */}
             <div className="group border-b border-white/10 hover:border-white/50 hover:bg-white/5 transition-all duration-300 p-8 flex flex-col md:flex-row justify-between items-center gap-6">
               <div className="flex gap-12 items-center w-full md:w-auto">
                 <div className="text-center min-w-[80px]">
-                  <div className="text-4xl font-light group-hover:scale-110 transition-transform">03</div>
-                  <div className="text-xs text-gray-400 uppercase tracking-widest mt-1">Nov</div>
+                  <div className="text-4xl font-light group-hover:scale-110 transition-transform">15</div>
+                  <div className="text-xs text-gray-400 uppercase tracking-widest mt-1">May</div>
                 </div>
                 <div className="flex flex-col">
-                  <span className="text-2xl font-light tracking-wide">Plumas & Flores</span>
-                  <span className="text-gray-500 uppercase text-xs tracking-widest mt-1">Porto, Portugal</span>
+                  <span className="text-2xl font-light tracking-wide">Retronom</span>
+                  <span className="text-gray-500 uppercase text-xs tracking-widest mt-1">Dortmund, Germany</span>
                 </div>
               </div>
               <a
@@ -350,136 +368,16 @@ export default function Home() {
               </a>
             </div>
 
-            {/* 05 NOV - PASSEVITE ART GALLERY Lisbon */}
+            {/* 16 MAY - What is Happening Here Gallery */}
             <div className="group border-b border-white/10 hover:border-white/50 hover:bg-white/5 transition-all duration-300 p-8 flex flex-col md:flex-row justify-between items-center gap-6">
               <div className="flex gap-12 items-center w-full md:w-auto">
                 <div className="text-center min-w-[80px]">
-                  <div className="text-4xl font-light group-hover:scale-110 transition-transform">05</div>
-                  <div className="text-xs text-gray-400 uppercase tracking-widest mt-1">Nov</div>
+                  <div className="text-4xl font-light group-hover:scale-110 transition-transform">16</div>
+                  <div className="text-xs text-gray-400 uppercase tracking-widest mt-1">May</div>
                 </div>
                 <div className="flex flex-col">
-                  <span className="text-2xl font-light tracking-wide">Passevite Art Gallery</span>
-                  <span className="text-gray-500 uppercase text-xs tracking-widest mt-1">Lisbon, Portugal</span>
-                </div>
-              </div>
-              <a
-                href="mailto:babakamusic@gmail.com"
-                className="w-full md:w-auto px-8 py-3 border border-white/30 hover:bg-white hover:text-black hover:border-white transition-all uppercase text-xs tracking-[0.2em] text-center"
-              >
-                Tickets
-              </a>
-            </div>
-
-            {/* 07 NOV - EXPERIMENTÁCULO Setúbal */}
-            <div className="group border-b border-white/10 hover:border-white/50 hover:bg-white/5 transition-all duration-300 p-8 flex flex-col md:flex-row justify-between items-center gap-6">
-              <div className="flex gap-12 items-center w-full md:w-auto">
-                <div className="text-center min-w-[80px]">
-                  <div className="text-4xl font-light group-hover:scale-110 transition-transform">07</div>
-                  <div className="text-xs text-gray-400 uppercase tracking-widest mt-1">Nov</div>
-                </div>
-                <div className="flex flex-col">
-                  <span className="text-2xl font-light tracking-wide">Experimentáculo</span>
-                  <span className="text-gray-500 uppercase text-xs tracking-widest mt-1">Setúbal, Portugal</span>
-                </div>
-              </div>
-              <a
-                href="mailto:babakamusic@gmail.com"
-                className="w-full md:w-auto px-8 py-3 border border-white/30 hover:bg-white hover:text-black hover:border-white transition-all uppercase text-xs tracking-[0.2em] text-center"
-              >
-                Tickets
-              </a>
-            </div>
-
-            {/* 12 NOV - GRÉMIO OPERÁRIO Coimbra */}
-            <div className="group border-b border-white/10 hover:border-white/50 hover:bg-white/5 transition-all duration-300 p-8 flex flex-col md:flex-row justify-between items-center gap-6">
-              <div className="flex gap-12 items-center w-full md:w-auto">
-                <div className="text-center min-w-[80px]">
-                  <div className="text-4xl font-light group-hover:scale-110 transition-transform">12</div>
-                  <div className="text-xs text-gray-400 uppercase tracking-widest mt-1">Nov</div>
-                </div>
-                <div className="flex flex-col">
-                  <span className="text-2xl font-light tracking-wide">Grémio Operário</span>
-                  <span className="text-gray-500 uppercase text-xs tracking-widest mt-1">Coimbra, Portugal</span>
-                </div>
-              </div>
-              <a
-                href="mailto:babakamusic@gmail.com"
-                className="w-full md:w-auto px-8 py-3 border border-white/30 hover:bg-white hover:text-black hover:border-white transition-all uppercase text-xs tracking-[0.2em] text-center"
-              >
-                Tickets
-              </a>
-            </div>
-
-            {/* 20 NOV - ALLAN VERS Cox */}
-            <div className="group border-b border-white/10 hover:border-white/50 hover:bg-white/5 transition-all duration-300 p-8 flex flex-col md:flex-row justify-between items-center gap-6">
-              <div className="flex gap-12 items-center w-full md:w-auto">
-                <div className="text-center min-w-[80px]">
-                  <div className="text-4xl font-light group-hover:scale-110 transition-transform">20</div>
-                  <div className="text-xs text-gray-400 uppercase tracking-widest mt-1">Nov</div>
-                </div>
-                <div className="flex flex-col">
-                  <span className="text-2xl font-light tracking-wide">Allan Vers</span>
-                  <span className="text-gray-500 uppercase text-xs tracking-widest mt-1">Cox, France</span>
-                </div>
-              </div>
-              <a
-                href="mailto:babakamusic@gmail.com"
-                className="w-full md:w-auto px-8 py-3 border border-white/30 hover:bg-white hover:text-black hover:border-white transition-all uppercase text-xs tracking-[0.2em] text-center"
-              >
-                Tickets
-              </a>
-            </div>
-
-            {/* 23 NOV - LE QUARTIER GÉNÉRAL OBERKAMPF Paris */}
-            <div className="group border-b border-white/10 hover:border-white/50 hover:bg-white/5 transition-all duration-300 p-8 flex flex-col md:flex-row justify-between items-center gap-6">
-              <div className="flex gap-12 items-center w-full md:w-auto">
-                <div className="text-center min-w-[80px]">
-                  <div className="text-4xl font-light group-hover:scale-110 transition-transform">23</div>
-                  <div className="text-xs text-gray-400 uppercase tracking-widest mt-1">Nov</div>
-                </div>
-                <div className="flex flex-col">
-                  <span className="text-2xl font-light tracking-wide">Le Quartier Général Oberkampf</span>
-                  <span className="text-gray-500 uppercase text-xs tracking-widest mt-1">Paris, France</span>
-                </div>
-              </div>
-              <a
-                href="mailto:babakamusic@gmail.com"
-                className="w-full md:w-auto px-8 py-3 border border-white/30 hover:bg-white hover:text-black hover:border-white transition-all uppercase text-xs tracking-[0.2em] text-center"
-              >
-                Tickets
-              </a>
-            </div>
-
-            {/* 26 NOV - Ô PETIT VOYAGEUR Douai (Acoustic) */}
-            <div className="group border-b border-white/10 hover:border-white/50 hover:bg-white/5 transition-all duration-300 p-8 flex flex-col md:flex-row justify-between items-center gap-6">
-              <div className="flex gap-12 items-center w-full md:w-auto">
-                <div className="text-center min-w-[80px]">
-                  <div className="text-4xl font-light group-hover:scale-110 transition-transform">26</div>
-                  <div className="text-xs text-gray-400 uppercase tracking-widest mt-1">Nov</div>
-                </div>
-                <div className="flex flex-col">
-                  <span className="text-2xl font-light tracking-wide">Ô Petit Voyageur</span>
-                  <span className="text-gray-500 uppercase text-xs tracking-widest mt-1">Douai, France (Acoustic Show)</span>
-                </div>
-              </div>
-              <a
-                href="mailto:babakamusic@gmail.com"
-                className="w-full md:w-auto px-8 py-3 border border-white/30 hover:bg-white hover:text-black hover:border-white transition-all uppercase text-xs tracking-[0.2em] text-center"
-              >
-                Tickets
-              </a>
-            </div>
-
-            {/* 27 NOV - Ô PETIT VOYAGEUR Douai */}
-            <div className="group border-b border-white/10 hover:border-white/50 hover:bg-white/5 transition-all duration-300 p-8 flex flex-col md:flex-row justify-between items-center gap-6">
-              <div className="flex gap-12 items-center w-full md:w-auto">
-                <div className="text-center min-w-[80px]">
-                  <div className="text-4xl font-light group-hover:scale-110 transition-transform">27</div>
-                  <div className="text-xs text-gray-400 uppercase tracking-widest mt-1">Nov</div>
-                </div>
-                <div className="flex flex-col">
-                  <span className="text-2xl font-light tracking-wide">Ô Petit Voyageur</span>
-                  <span className="text-gray-500 uppercase text-xs tracking-widest mt-1">Douai, France</span>
+                  <span className="text-2xl font-light tracking-wide">What is Happening Here Gallery</span>
+                  <span className="text-gray-500 uppercase text-xs tracking-widest mt-1">Amsterdam, Netherlands</span>
                 </div>
               </div>
               <a
@@ -510,92 +408,18 @@ export default function Home() {
             </button>
 
           <div className={`
-            max-w-4xl mx-auto space-y-6 opacity-60 overflow-hidden transition-all duration-500 ease-in-out
+            max-w-2xl mx-auto opacity-60 overflow-hidden transition-all duration-500 ease-in-out
             ${showPastShows ? 'max-h-[2000px] mt-8' : 'max-h-0'}
           `}>
-            {/* 10 SEP - Platform Tavern */}
-            <div className="group border-b border-white/10 p-8 flex flex-col md:flex-row justify-between items-center gap-6">
-              <div className="flex gap-12 items-center w-full md:w-auto">
-                <div className="text-center min-w-[80px]">
-                  <div className="text-4xl font-light">10</div>
-                  <div className="text-xs text-gray-400 uppercase tracking-widest mt-1">Sep</div>
-                </div>
-                <div className="flex flex-col">
-                  <span className="text-2xl font-light tracking-wide">Platform Tavern</span>
-                  <span className="text-gray-500 uppercase text-xs tracking-widest mt-1">Southampton, UK</span>
+            {pastShows.map(({ date, venue, city }) => (
+              <div key={date} className="border-b border-white/10 py-3 flex gap-4 text-sm">
+                <span className="w-20 shrink-0 text-gray-400 uppercase tracking-widest text-xs pt-1">{date}</span>
+                <div className="flex flex-col md:flex-row md:gap-4">
+                  <span className="font-light tracking-wide">{venue}</span>
+                  <span className="text-gray-500 uppercase text-xs tracking-widest md:pt-1">{city}</span>
                 </div>
               </div>
-            </div>
-
-            {/* 12 SEP - Medina Bookshop */}
-            <div className="group border-b border-white/10 p-8 flex flex-col md:flex-row justify-between items-center gap-6">
-              <div className="flex gap-12 items-center w-full md:w-auto">
-                <div className="text-center min-w-[80px]">
-                  <div className="text-4xl font-light">12</div>
-                  <div className="text-xs text-gray-400 uppercase tracking-widest mt-1">Sep</div>
-                </div>
-                <div className="flex flex-col">
-                  <span className="text-2xl font-light tracking-wide">Medina Bookshop</span>
-                  <span className="text-gray-500 uppercase text-xs tracking-widest mt-1">Cowes, UK</span>
-                </div>
-              </div>
-            </div>
-
-            {/* 17 SEP - Biddle Bros */}
-            <div className="group border-b border-white/10 p-8 flex flex-col md:flex-row justify-between items-center gap-6">
-              <div className="flex gap-12 items-center w-full md:w-auto">
-                <div className="text-center min-w-[80px]">
-                  <div className="text-4xl font-light">17</div>
-                  <div className="text-xs text-gray-400 uppercase tracking-widest mt-1">Sep</div>
-                </div>
-                <div className="flex flex-col">
-                  <span className="text-2xl font-light tracking-wide">Biddle Bros</span>
-                  <span className="text-gray-500 uppercase text-xs tracking-widest mt-1">London, UK</span>
-                </div>
-              </div>
-            </div>
-
-            {/* 18 SEP - The Jenny Lind */}
-            <div className="group border-b border-white/10 p-8 flex flex-col md:flex-row justify-between items-center gap-6">
-              <div className="flex gap-12 items-center w-full md:w-auto">
-                <div className="text-center min-w-[80px]">
-                  <div className="text-4xl font-light">18</div>
-                  <div className="text-xs text-gray-400 uppercase tracking-widest mt-1">Sep</div>
-                </div>
-                <div className="flex flex-col">
-                  <span className="text-2xl font-light tracking-wide">The Jenny Lind</span>
-                  <span className="text-gray-500 uppercase text-xs tracking-widest mt-1">Hastings, UK</span>
-                </div>
-              </div>
-            </div>
-
-            {/* 19 SEP - Hanushka Coffee House */}
-            <div className="group border-b border-white/10 p-8 flex flex-col md:flex-row justify-between items-center gap-6">
-              <div className="flex gap-12 items-center w-full md:w-auto">
-                <div className="text-center min-w-[80px]">
-                  <div className="text-4xl font-light">19</div>
-                  <div className="text-xs text-gray-400 uppercase tracking-widest mt-1">Sep</div>
-                </div>
-                <div className="flex flex-col">
-                  <span className="text-2xl font-light tracking-wide">Hanushka Coffee House</span>
-                  <span className="text-gray-500 uppercase text-xs tracking-widest mt-1">Hastings, UK</span>
-                </div>
-              </div>
-            </div>
-
-            {/* 15-28 OCT - Italian Tour */}
-            <div className="group border-b border-white/10 p-8 flex flex-col md:flex-row justify-between items-center gap-6">
-              <div className="flex gap-12 items-center w-full md:w-auto">
-                <div className="text-center min-w-[80px]">
-                  <div className="text-3xl font-light">15—28</div>
-                  <div className="text-xs text-gray-400 uppercase tracking-widest mt-1">Oct</div>
-                </div>
-                <div className="flex flex-col">
-                  <span className="text-2xl font-light tracking-wide">Italian Tour</span>
-                  <span className="text-gray-500 uppercase text-xs tracking-widest mt-1">For booking contact Cattivi Guagliuni Booking</span>
-                </div>
-              </div>
-            </div>
+            ))}
           </div>
           </div>
         </div>
