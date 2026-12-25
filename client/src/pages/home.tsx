@@ -328,11 +328,11 @@ export default function Home() {
           <p className="text-center text-gray-400 text-sm uppercase tracking-widest mb-16">2027</p>
 
           <div className="max-w-4xl mx-auto space-y-6">
-            {/* 09 MAR - Galeriehaus */}
+            {/* 19 MAR - Galeriehaus */}
             <div className="group border-b border-white/10 hover:border-white/50 hover:bg-white/5 transition-all duration-300 p-8 flex flex-col md:flex-row justify-between items-center gap-6">
               <div className="flex gap-12 items-center w-full md:w-auto">
                 <div className="text-center min-w-[80px]">
-                  <div className="text-4xl font-light group-hover:scale-110 transition-transform">09</div>
+                  <div className="text-4xl font-light group-hover:scale-110 transition-transform">19</div>
                   <div className="text-xs text-gray-400 uppercase tracking-widest mt-1">Mar</div>
                 </div>
                 <div className="flex flex-col">
